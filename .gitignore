@@ -27,3 +27,6 @@ raw_output_backup.txt
 draft_*.json
 kingsfield/
 data/*.backup_*.json
+
+# Personal journal entries (not for the public repo)
+docs/journal_*
